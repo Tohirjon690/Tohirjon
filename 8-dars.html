@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        div{
+            width: 400px;
+            height: 200px;
+            border: 5px solid black;
+            margin: 10px;
+        }
+        h1{
+            border: 5px solid black;
+            margin: 10px;
+        }
+        b{
+            padding: 2px;
+            border: 5px solid black;
+            margin: 10px; 
+        }
+
+        .div2{
+            /* Static - Odatiy - left, right ... orqali tegni siljitib bo'lmaydi */
+            position: static;
+            /* Absolute - teg oldingi joyida chiqadi, lekin egallagan maydoni yo'qoladi */
+            position: absolute;
+            /* top: 0px; */
+            position: fixed;
+            /* right: 0px;
+            bottom: 0px; */
+
+            position: sticky;
+            top: 5px;
+        }
+
+        .relativUchun{
+            position: relative;
+            left: 100px;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <h1> bu h1</h1>
+    <div class="div2">
+        <br>
+        <b>Matn</b>
+    </div>
+    <h1 class="relativUchun"> bu relative</h1>
+
+    <h2 style="height: 1000px; color: white;">asd</h2>
+
+</body>
+</html>
